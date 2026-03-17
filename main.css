@@ -1,0 +1,229 @@
+/* Color Palette & Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap');
+
+body {
+    background-color: #fff9fb; /* Soft blush white */
+    font-family: 'Quicksand', sans-serif;
+    color: #5d4a4a;
+    margin: 0;
+}
+
+/* Header / Nav */
+nav {
+    background: #ffb7c5; /* Sakura Pink */
+    color: white;
+    padding: 1.5rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+nav h1 { margin: 0; font-size: 1.5rem; }
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    background: rgba(255,255,255,0.2);
+    padding: 8px 15px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover { background: white; color: #ffb7c5; }
+
+/* Search Bar */
+.search-bar {
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 5px;
+}
+
+.search-bar input, .search-bar select {
+    margin-top: 5px;
+    border: 2px solid #ffd1dc;
+    border-radius: 25px;
+    padding: 10px 20px;
+    outline: none;
+}
+
+/* Gallery Grid */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); /* Uniform width */
+    gap: 30px;
+    padding: 40px;
+}
+
+/* The "Pretty" Card */
+.card {
+    background: white;
+    border: none;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 10px 20px rgba(255, 183, 197, 0.2);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Keeps buttons at the bottom */
+    transition: transform 0.3s ease;
+    height: 400px; /* Fixed height for uniformity */
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.card h3 { margin: 10px 0; color: #ff8da1; }
+
+.badge {
+    background: #f0e4ff;
+    color: #a084ca;
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    display: inline-block;
+}
+
+/* Pretty Buttons */
+.card-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.btn-view, .btn-edit, .btn-delete {
+    flex: 1;
+    text-align: center;
+    text-decoration: none;
+    padding: 8px 0;
+    border-radius: 12px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: white;
+}
+
+.btn-view { background: #b2e2f2; }   /* Sky Blue */
+.btn-edit { background: #ffe182; }   /* Honey Yellow */
+.btn-delete { background: #ff9aa2; } /* Pastel Red */
+
+/* Print Mode */
+@media print {
+    .no-print { display: none !important; }
+    .card { box-shadow: none; border: 1px solid #eee; height: auto; }
+}
+/* Form Container */
+.form-container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.cute-form {
+    background: white;
+    padding: 40px;
+    border-radius: 30px;
+    box-shadow: 0 15px 30px rgba(255, 183, 197, 0.2);
+}
+
+.cute-form h2 {
+    color: #ff8da1;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #8b7676;
+    font-size: 0.9rem;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-row .form-group { flex: 1; }
+
+.cute-form input, .cute-form select, .cute-form textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #fff0f3;
+    border-radius: 15px;
+    background: #fffcfd;
+    font-family: inherit;
+    transition: 0.3s;
+}
+
+.cute-form input:focus {
+    border-color: #ffb7c5;
+    background: white;
+    outline: none;
+}
+
+.btn-save {
+    width: 100%;
+    background: #ffb7c5;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 15px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.btn-save:hover {
+    background: #ff8da1;
+    transform: scale(1.02);
+}
+
+.alert {
+    background: #e8f7ef;
+    color: #2d8a58;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 600;
+}   
+.btn-filter {
+    background-color: #ffb7c5; /* Matching Sakura Pink */
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px; /* Rounded pill shape */
+    font-family: 'Quicksand', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-left: 10px;
+    box-shadow: 0 4px 6px rgba(255, 183, 197, 0.2);
+}
+
+.btn-filter:hover {
+    background-color: #ff8da1; /* Darker pink on hover */
+    transform: translateY(-2px); /* Subtle lift */
+    box-shadow: 0 6px 12px rgba(255, 183, 197, 0.3);
+}
+
+.btn-filter:active {
+    transform: translateY(0);
+}
